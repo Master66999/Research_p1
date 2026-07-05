@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/lawan/Downloads/daily study/reacher/mlruns/1/models/m-f9ff1bdc42504dd0988e3e08bcc0f252/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.1
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-f9ff1bdc42504dd0988e3e08bcc0f252
+model_size_bytes: 12112506
+model_uuid: m-f9ff1bdc42504dd0988e3e08bcc0f252
+prompts: null
+run_id: 40abfbb4e9c645bca1065a11b08cc0ee
+utc_time_created: '2026-07-01 15:38:14.070788'

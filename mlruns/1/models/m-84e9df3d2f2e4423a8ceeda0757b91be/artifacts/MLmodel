@@ -1,0 +1,27 @@
+artifact_path: file:C:/Users/lawan/Downloads/daily study/reacher/mlruns/1/models/m-84e9df3d2f2e4423a8ceeda0757b91be/artifacts
+flavors:
+  lightgbm:
+    code: null
+    data: model.skops
+    lgb_version: 4.6.0
+    model_class: lightgbm.sklearn.LGBMClassifier
+    serialization_format: skops
+    skops_trusted_types:
+    - lightgbm.sklearn.LGBMRegressor
+    - lightgbm.basic.Booster
+    - collections.OrderedDict
+    - lightgbm.sklearn.LGBMClassifier
+  python_function:
+    data: model.skops
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.lightgbm
+    python_version: 3.13.5
+mlflow_version: 3.14.0
+model_id: m-84e9df3d2f2e4423a8ceeda0757b91be
+model_size_bytes: 384456
+model_uuid: m-84e9df3d2f2e4423a8ceeda0757b91be
+prompts: null
+run_id: fe53625b26324c1c82fcf9413dfa425c
+utc_time_created: '2026-07-01 15:39:31.944174'

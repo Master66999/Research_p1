@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/lawan/Downloads/daily study/reacher/mlruns/1/models/m-1e712e9bb3634b63b6e3f2f8f459cf87/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.5
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.3.0
+mlflow_version: 3.14.0
+model_id: m-1e712e9bb3634b63b6e3f2f8f459cf87
+model_size_bytes: 258632
+model_uuid: m-1e712e9bb3634b63b6e3f2f8f459cf87
+prompts: null
+run_id: 198ae16c428f40edbc5dafb66d60085e
+utc_time_created: '2026-07-01 15:38:58.056468'
